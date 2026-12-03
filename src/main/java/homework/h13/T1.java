@@ -1,5 +1,6 @@
 package homework.h13;
 
+// LeetCode: https://leetcode.com/problems/first-bad-version/
 class T1 {
 
   private final int badVersion;
