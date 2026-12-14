@@ -2,6 +2,7 @@ package homework.h14;
 
 import java.util.Stack;
 
+// https://leetcode.com/problems/implement-queue-using-stacks/
 public class T2 {
 
   private final Stack<Integer> input = new Stack<>();
